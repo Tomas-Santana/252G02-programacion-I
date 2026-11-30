@@ -20,7 +20,7 @@ int main() {
 
     Estudiante* p = &estudiante;
 
-    std::cout << "Nombre: " << p->nombre << "\n";
+    std::cout << "Nombre: " << (*p).nombre << "\n";
 
     // p->nota significa lo mismo que (*p).nota
     std::cout << "Con flecha: " << p->nota << "\n";

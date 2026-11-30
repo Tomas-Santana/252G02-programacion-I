@@ -43,7 +43,6 @@ char aMinuscula(char c) {
 bool esVocal(char c) {
     // AGREGAR:
     // Devolver true si c es una vocal y false si no.
-
     return false;
 }
 

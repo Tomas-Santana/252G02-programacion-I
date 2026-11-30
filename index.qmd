@@ -48,3 +48,16 @@ Para utilizar en las computadoras del laboratorio de la universidad.
 Editor de código fuente recomendado para la asignatura.
 
 [Descargar Visual Studio Code](https://code.visualstudio.com/download)
+
+## Notas
+
+[Strings](notes/10-strings.pdf)
+[Punteros](notes/11-punteros.pdf)
+
+## Diapositivas
+
+[Laboratorio 9](labs/09-punteros/diapositivas.pdf)
+
+## Guías
+
+[Taller 2](notes/E2-guia-taller-2.pdf)

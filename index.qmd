@@ -52,6 +52,7 @@ Editor de código fuente recomendado para la asignatura.
 ## Notas
 
 [Strings](notes/10-strings.pdf)
+
 [Punteros](notes/11-punteros.pdf)
 
 ## Diapositivas

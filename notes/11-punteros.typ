@@ -3,8 +3,8 @@
 #import "@preview/codly:1.3.0": *
 
 #show: minimal-note.with(
-  title: [Programación I: Punteros],
-  author: [Notas de estudio],
+  title: [Clase 11. Punteros],
+  author: [Tomas Santana],
   date: [Noviembre, 2026],
   show-outline: false,
 )

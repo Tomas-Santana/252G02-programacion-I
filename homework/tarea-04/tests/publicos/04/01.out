@@ -1,0 +1,11 @@
+X: 0
+Y: 3
+Bateria: 7
+Error: bateria insuficiente
+Error: robot inexistente
+Error: direccion invalida
+X: -1
+Y: -2
+Bateria: 0
+Mas lejano: R3
+Distancia: 6

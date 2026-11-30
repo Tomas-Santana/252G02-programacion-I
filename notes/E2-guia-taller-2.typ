@@ -3,8 +3,8 @@
 #import "@preview/codly:1.3.0": *
 
 #show: minimal-note.with(
-  title: [Programación I: Guía de estudio para el Taller 2],
-  author: [Arreglos, funciones, structs, strings y punteros],
+  title: [Guía de estudio para el Taller 2],
+  author: [Tomas Santana],
   date: [Noviembre, 2026],
   show-outline: false,
 )
